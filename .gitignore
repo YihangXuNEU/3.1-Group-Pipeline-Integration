@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+models/*.pt
+models/easyocr/*.pth
+models/docling/*/model.safetensors
+data/pdfs/*.pdf
+
+# Local course inputs and credentials
+/data/ground_truth.csv
+/.env
+/.env.*
+*.zip

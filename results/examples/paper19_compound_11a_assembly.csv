@@ -1,0 +1,2 @@
+paper_id,page,band,R1,R1_ocr,A,X,R2_crop,assembled_smiles,flags,status
+19,9,1,nC3H7,nCzHz,"2,4",CH,19_p9_007,CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(OC)cc4Cl)cc23)c1F,,assembled

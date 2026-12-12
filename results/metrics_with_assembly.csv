@@ -1,0 +1,8 @@
+paper_id,reference_entries,excluded_references,unique_references,wildcard_references,crop_count,valid,wildcard,invalid,valid_rate,unique_valid_predictions,exactly_recovered,exact_recovery,unique_precision,mean_best_tanimoto,phase1_exactly_recovered,phase1_exact_recovery,recovery_change_pp
+1,17,0,17,0,18,18,0,0,1.0,17,17,1.0,1.0,1.0,17,1.0,0.0
+2,34,0,34,1,104,34,68,2,0.326923,32,30,0.882353,0.9375,0.948082,9,0.264706,61.765
+4,61,0,60,0,143,79,61,3,0.552448,55,48,0.8,0.872727,0.936535,14,0.233333,56.667
+6,1,0,1,0,2,2,0,0,1.0,2,0,0.0,0.0,0.932203,0,0.0,0.0
+16,4,0,4,0,8,8,0,0,1.0,8,2,0.5,0.25,0.773333,1,0.25,25.0
+19,105,0,104,4,138,104,34,0,0.753623,99,95,0.913462,0.959596,0.983903,19,0.182692,73.077
+ALL,222,0,220,5,413,245,163,5,0.59322,213,192,0.872727,0.901408,0.962629,60,0.272727,60.0

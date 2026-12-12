@@ -1,0 +1,2 @@
+paper_id,molecule_names,true_canonical,reference_status,exact_match,best_crop_id,best_prediction,best_tanimoto
+19,11a,CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(OC)cc4Cl)cc23)c1F,valid,True,assembled_grid_paper19_page9:1,CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(OC)cc4Cl)cc23)c1F,1.0
